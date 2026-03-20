@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Végétalisme — Deux vérités</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUDIO ELEMENT -->
+<audio id="bg-audio" loop preload="auto">
+  <source src="https://res.cloudinary.com/dl0haulhb/video/upload/adore_-_did_i_tell_you_that_i_miss_you__mp3.pm_rigqb9.mp3" type="audio/mpeg">
+</audio>
+
+<!-- START OVERLAY -->
+<div id="start-overlay">
+  <div class="start-hint">Touche l'écran pour commencer</div>
+</div>
+
+<!-- AUDIO INDICATOR -->
+<div id="audio-indicator" class="paused">
+  <div class="audio-dot"></div>
+  <span class="audio-text">Musique</span>
+</div>
+
+<div id="loader">
+  <div id="lw">Je suis coincé entre.</div>
+  <div id="lb"></div>
+  <div id="ls">Deux vérités sur ce que je mange</div>
+</div>
+
+<canvas id="cv"></canvas>
+
+<nav>
+  <div class="brand">Végétalisme</div>
+  <ul class="navl">
+    <li><a href="#perspectives">Perspectives</a></li>
+    <li><a href="#closing">Choisir</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hw">
+    <p class="heye">Un conflit intérieur</p>
+    <h1 class="hh1">
+      <span class="hl"><span>Je suis</span></span>
+      <span class="hl"><span>coincé</span></span>
+      <span class="hl"><span class="grad">entre.</span></span>
+    </h1>
+    <p class="hsub">Deux vérités sur le végétalisme. Les deux résonnent en moi.<br>L'une me dit de rester fidèle à mes valeurs. L'autre me rappelle d'où je viens.</p>
+  </div>
+</section>
+
+<section id="stuck">
+  <div class="sw">
+    <p class="sl rv">La question qui me hante</p>
+    <h2 class="sq rv">"Faut-il couper les ponts avec ceux qui ne comprennent pas ?"</h2>
+    <div class="sdiv rv"><div class="sdl"></div><div class="sdg"></div><div class="sdl"></div></div>
+    <p class="sb rv">Je ne mange plus d'animaux. Mais ma famille, mes potes, eux oui. Est-ce que je reste à table ? Est-ce que je défends mes convictions en silence ?</p>
+  </div>
+</section>
+
+<section id="perspectives">
+  <div class="ph"><span class="sl2 rv">Deux perspectives</span></div>
+  <div class="pgrid">
+    <div class="pc cl rl">
+      <div class="cbi"></div>
+      <div class="cnum">01 / 02</div>
+      <span class="cpill pll"><span class="pd pdl"></span>Intégrité</span>
+      <h3 class="ct tl">Rester<br>fidèle.</h3>
+      <p class="cd">J'ai fait ce choix par conviction. Pour les animaux, pour la planète, pour ma santé. Ce n'est pas une phase, c'est qui je suis devenu.</p>
+      <div class="cql qll">
+        <p class="cq">"Je ne peux pas faire semblant. Je ne peux pas dire que c'est okay alors que je sais ce qui se passe dans les abattoirs. Si mes proches ne l'acceptent pas, c'est leur problème, pas le mien."</p>
+      </div>
+      <p class="cd">Ma grand-mère me dit que je fais une fixation. Mon père me demande si je mange au moins du poisson. Mais si je commence à transiger, qu'est-ce qui reste de mes valeurs ?</p>
+      <div class="cg">🌱</div>
+    </div>
+    <div class="pc cr rr">
+      <div class="cbi"></div>
+      <div class="cnum">02 / 02</div>
+      <span class="cpill plp"><span class="pd pdp"></span>Rassemblement</span>
+      <h3 class="ct tp">Rester<br>en lien.</h3>
+      <p class="cd">Je suis devenu végétalien, mais je viens d'une famille où le barbecue du dimanche est sacré. Où la viande, c'est la fête, le partage, l'amour.</p>
+      <div class="cql qlp">
+        <p class="cq">"Si je refuse leur nourriture, si je fais la morale à table, je deviens l'étranger. Et qui vais-je convaincre en étant celui qu'on évite d'inviter ?"</p>
+      </div>
+      <p class="cd">Un sage m'a dit : "On ne change pas les gens en leur tournant le dos, mais en restant à table suffisamment longtemps pour qu'ils posent des questions."</p>
+      <div class="cg" style="font-size:6rem">🤝</div>
+    </div>
+    <div class="vsp">vs</div>
+  </div>
+</section>
+
+<section class="mani">
+  <div class="mbg mbgl">INTÉGRITÉ</div>
+  <div class="mc mri">
+    <span class="me mel rv">Perspective une — Intégrité</span>
+    <h2 class="mt tl rv">Mes<br>valeurs<br>d'abord.</h2>
+    <p class="mb rv">J'ai vu les documentaires. J'ai pleuré sur les images. Je peux plus faire comme si. Chaque repas sans viande est un acte politique, un refus de la violence.</p>
+    <p class="mk mkl rv">"Je préfère manger seul mais en paix avec moi-même, que bien entouré mais rongé par la culpabilité."</p>
+    <p class="mb rv">Ceux qui m'aiment vraiment finiront par comprendre. Les autres... tant pis. Je n'ai pas changé pour plaire, je ne vais pas changer pour plaire non plus.</p>
+  </div>
+</section>
+
+<section class="mani">
+  <div class="mbg mbgr">LIEN</div>
+  <div class="mc mle">
+    <span class="me mep rv">Perspective deux — Rassemblement</span>
+    <h2 class="mt tp rv">Le lien<br>avant<br>tout.</h2>
+    <p class="mb rv">Ma mère cuisine avec amour depuis toujours. Si je refuse son plat, je refuse une partie d'elle. Est-ce que la pureté de mes convictions vaut la peine de la blesser ?</p>
+    <p class="mk mkp rv">"Le changement ne vient pas par la confrontation, mais par la présence. Reste. Partage. Inspire sans imposer."</p>
+    <p class="mb rv">Je veux montrer qu'on peut être végétalien et venir au barbecue. Qu'on peut apporter ses propres grillades et rigoler avec les autres. Que c'est possible, ensemble.</p>
+  </div>
+</section>
+
+<section id="closing">
+  <div class="cw">
+    <span class="ceye rv">La question demeure</span>
+    <h2 class="ctit rv">Quelle<br><span class="grad">voie</span><br>choisir ?</h2>
+    <p class="csub rv">Peut-être que la réponse n'est pas de choisir. Peut-être que rester coincé entre les deux — cette tension — c'est exactement là où je dois être.</p>
+    <div class="br rv">
+      <button class="cbtn bl" onclick="choose('valeurs')">Je choisis mes valeurs</button>
+      <button class="cbtn bp" onclick="choose('lien')">Je choisis le lien</button>
+    </div>
+    <div id="rmsg"></div>
+  </div>
+</section>
+
+<footer>
+  <span class="ft">Végétalisme — Deux vérités</span>
+  <span class="ft">Une question, pas une réponse</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
